@@ -6,13 +6,13 @@
 ---
 
 ### 👨💻 About Me  
-I’m a passionate **Software Engineer** with **4+ years of experience** in web development, dedicated to building scalable, high-performance solutions. My expertise spans optimizing infrastructure, enhancing user engagement, and driving technical excellence through collaboration. I thrive in dynamic environments where innovation and problem-solving are at the forefront.  
+I’m a passionate **Software Engineer** with **5+ years of experience** in web development, dedicated to building scalable, high-performance solutions. My expertise spans optimizing infrastructure, enhancing user engagement, and driving technical excellence through collaboration. I thrive in dynamic environments where innovation and problem-solving are at the forefront.  
 
 ---
 
 ### 🛠️ Technical Skills  
-- **Languages:** JavaScript, TypeScript  
-- **Frameworks & Tools:** React, Node.js, Next.js, HTML/CSS  
+- **Languages:** JavaScript, TypeScript, PHP  
+- **Frameworks & Tools:** React, Node.js, Next.js, HTML/CSS, Laravel, React Native, Ionic, Angular  
 - **Cloud & DevOps:** Vercel, Google Cloud Platform, CI/CD  
 - **Databases:** PostgreSQL, MySQL, MongoDB  
 - **Soft Skills:** Problem-solving, Team Collaboration  
