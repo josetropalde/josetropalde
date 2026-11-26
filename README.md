@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/🇧🇷-Português-009C3B?style=flat-square" alt="Português" /></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/🇺🇸-English-3C3B6E?style=flat-square" alt="English" /></a>
+</p>
+
 <h1 align="center">Olá, eu sou o José 👋</h1>
 
 <p align="center">
@@ -8,7 +13,6 @@
   <a href="https://www.linkedin.com/in/josetropalde/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Indaiatuba%2C%20SP-Brasil-2ea44f?style=for-the-badge" alt="Localização" />
 </p>
 
 ---
