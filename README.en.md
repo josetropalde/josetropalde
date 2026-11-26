@@ -13,7 +13,6 @@
   <a href="https://www.linkedin.com/in/josetropalde/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Indaiatuba%2C%20SP-Brazil-2ea44f?style=for-the-badge" alt="Location" />
 </p>
 
 ---
